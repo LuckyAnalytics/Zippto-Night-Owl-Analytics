@@ -1,4 +1,3 @@
-
 from pathlib import Path
 import pandas as pd
 import streamlit as st
@@ -196,10 +195,22 @@ h1:hover, h2:hover, h3:hover {
     border-top: 1px solid #F0DCE8 !important;
 }
 
-/* Alerts */
+/* Alerts - General */
 [data-testid="stAlert"] p,
 [data-testid="stAlert"] span {
     color: #C2B0B8 !important;
+    font-weight: 600 !important;
+}
+
+/* Available Status - Fresh Leaf Green */
+div[data-testid="stAlertContainer"]:has([data-testid="stAlertContentSuccess"]) {
+    background-color: #CCF4D0 !important;
+    border: 1px solid #A9E6B0 !important;
+    border-radius: 8px !important;
+}
+
+div[data-testid="stAlertContentSuccess"] p {
+    color: #237A35 !important;
     font-weight: 600 !important;
 }
 
@@ -229,6 +240,7 @@ hr {
 
 </style>
 """, unsafe_allow_html=True)
+
 
 
 # =====================================================
