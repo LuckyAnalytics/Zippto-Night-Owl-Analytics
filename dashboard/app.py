@@ -199,7 +199,7 @@ h1:hover, h2:hover, h3:hover {
 /* Alerts */
 [data-testid="stAlert"] p,
 [data-testid="stAlert"] span {
-    color: #174D32 !important;
+    color: #C2B0B8 !important;
     font-weight: 600 !important;
 }
 
