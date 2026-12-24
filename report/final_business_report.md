@@ -56,6 +56,9 @@ Day operations are profitable, while night operations
 currently generate negative contribution margin.
 Cost optimization and targeted experimentation are
 recommended before expanding night delivery.
+currently generate negative contribution margin.
+Cost optimization and targeted experimentation are
+recommended before expanding night delivery.
 
 
 

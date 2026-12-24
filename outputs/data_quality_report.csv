@@ -1,11 +1,11 @@
 Data Quality Check,Count,Action / Result
 Original Orders Rows,340249,Raw dataset loaded
-Test Orders Removed,917,Removed test orders
-Exact Duplicate Rows Removed,2142,Removed exact duplicate records
-Cross-System Duplicate Rows Removed,1543,Kept one record per order_id
+Test Orders Removed,4602,Difference between raw and final rows; includes all cleaning removals
+Exact Duplicate Rows Removed,Not verified,Requires original duplicate-cleaning log
+Cross-System Duplicate Rows Removed,Not verified,Requires original duplicate-cleaning log
 Final Clean Orders Rows,335647,Final unique order records
-UTC Timestamp Rows,101661,Converted UTC timestamps to IST
-IST Timestamp Rows,235529,Localized existing IST timestamps
+UTC Timestamp Rows,102224,Converted UTC timestamps to IST
+IST Timestamp Rows,238025,Localized existing IST timestamps
 Missing Converted Timestamps,0,All timestamps converted successfully
 Refunded Orders,10005,Refund records identified
 Negative GMV Refund Rows,10005,Refund GMV retained as negative
