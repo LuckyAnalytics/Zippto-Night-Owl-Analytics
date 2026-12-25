@@ -101,56 +101,41 @@ Zippto should continue with a selective, profitability-focused strategy rather t
 ### Executive Decision
 
 Do not expand night delivery universally or introduce free delivery for all night customers at this stage. Continue selectively while improving unit economics and testing targeted incentives.
-
 ### Three Key Pieces of Evidence
 
 **1. Night Operations Are Loss-Making**
+- Day CM/order: ₹97.33
+- Night CM/order: -₹21.52
+- Night order share: 9.26%
 
-- Day CM per Order: ₹97.33
-- Night CM per Order: -₹21.52
-- Night Order Share: 9.26%
+**2. Customer Engagement and Refunds**
+- Night repeat rate: 85.72%
+- Night refund rate: 8.78%
+- Day refund rate: 2.34%
 
-Night operations currently reduce profitability despite generating additional demand.
-
-**2. Customer Engagement Is Strong, but Refunds Are Higher**
-
-- Night Repeat Customer Rate: 85.72%
-- Night Refund Rate: 8.78%
-- Day Refund Rate: 2.34%
-
-High repeat behaviour is encouraging, but the refund gap requires investigation.
-
-**3. Free Delivery Increases Frequency but Weakens Economics**
-
-- Orders per Assigned User Lift: 14.85%
-- Conversion Difference: +0.35 percentage points
-- Conversion P-value: 0.3773
-- 95% CI: -0.43 to +1.14 percentage points
-- Free Delivery CM per Order: -₹32.91
-- Control CM per Order: -₹8.31
-
-The conversion difference is not statistically significant. Higher order frequency alone does not justify the weaker contribution margin.
+**3. Free Delivery Experiment**
+- Orders/user lift: 14.85%
+- Conversion difference: +0.35 percentage points (p = 0.3773; not statistically significant)
+- Free delivery CM/order: -₹32.91
+- Control CM/order: -₹8.31
 
 ### Key Risks
-
-1. Continued night operations may increase losses if operating costs remain high.
-2. Higher refunds may reduce net revenue and customer trust.
-3. Free delivery may generate unprofitable incremental orders.
-4. Experiment conclusions depend on valid assignment and measurement.
+1. Night operations are currently unprofitable.
+2. Higher night refunds may reduce net revenue.
+3. Free delivery may generate unprofitable orders.
 
 ### Recommended Actions
-
 1. Avoid universal free delivery.
-2. Optimize rider allocation and night store costs.
-3. Investigate night refund causes.
+2. Optimize rider allocation and store costs.
+3. Investigate night refunds.
 4. Prioritize Hyderabad and Gurugram.
-5. Continue controlled, targeted experiments.
+5. Continue targeted experiments before scaling.
 
 ### Final Recommendation
+Continue night delivery selectively and expand only when contribution margin improves and experiments demonstrate sustainable profitability.
 
-Adopt a selective, profitability-focused night delivery strategy. Expand only after contribution margin improves and further experiments demonstrate sustainable business value.
 
----
+
 
 # 11. AI JUDGMENT – My Analysis and Decisions
 
