@@ -1,15 +1,14 @@
-
 # ZIPPTO NIGHT OWL
 ## Data Analytics & Business Performance Report
 
 ### 1. Project Overview
-This project analyzes Zippto's 16-week operational data
-to evaluate night delivery performance, profitability,
-customer behaviour and free delivery experimentation.
 
-Night operations are defined as 00:00 to 04:00 IST.
+This project analyzes 16 weeks of Zippto operational data to evaluate night delivery performance, profitability, customer behaviour and the free delivery experiment.
+
+Night operations are defined as 00:00–04:00 IST. The analysis focuses on delivered orders and contribution margin.
 
 ### 2. Overall Business Performance
+
 - Total Delivered Orders: 316,981
 - Total GMV: ₹17.96 Crore
 - Net GMV: ₹17.59 Crore
@@ -18,148 +17,175 @@ Night operations are defined as 00:00 to 04:00 IST.
 - Overall CM per Order: ₹86.32
 
 ### 3. Day vs Night Performance
+
 - Day CM per Order: ₹97.33
 - Night CM per Order: -₹21.52
 - Night Order Share: 9.26%
 - Day On-Time Delivery: 66.55%
 - Night On-Time Delivery: 80.31%
 
-### 4. City-wise Night Profitability
-- Bengaluru: -₹1.77 per order
-- Gurugram: -₹50.65 per order
-- Hyderabad: -₹52.14 per order
-- Mumbai: -₹9.41 per order
+Night delivery has better on-time performance, but its contribution margin is negative.
 
-Hyderabad has the most negative night contribution
-margin per order.
+### 4. City-wise Night Profitability
+
+| City | Night CM per Order |
+|---|---:|
+| Bengaluru | -₹1.77 |
+| Gurugram | -₹50.65 |
+| Hyderabad | -₹52.14 |
+| Mumbai | -₹9.41 |
+
+Hyderabad has the most negative night contribution margin per order, followed by Gurugram.
 
 ### 5. Customer Behaviour
+
 - Night Repeat Customer Rate: 85.72%
 - Day Refund Rate: 2.34%
 - Night Refund Rate: 8.78%
 
+Night customers show strong repeat behaviour, but night refunds are substantially higher.
+
 ### 6. Free Delivery Experiment
-- Free Delivery Orders per User Lift: 14.85%
-- Conversion improvement was not statistically significant.
+
+- Free Delivery Night Orders per User Lift: 14.85%
+- Control Conversion Rate: 21.18%
+- Free Delivery Conversion Rate: 21.53%
+- Conversion Difference: +0.35 percentage points
+- Conversion P-value: 0.3773
+- Conversion 95% Confidence Interval: -0.43 to +1.14 percentage points
 - Free Delivery CM per Order: -₹32.91
 - Control CM per Order: -₹8.31
 
-### 7. Recommendations
+Free delivery increased night orders per assigned user by 14.85%. However, the conversion improvement was not statistically significant (p = 0.3773). The free delivery group also had weaker contribution margin per order.
+
+The weekly results indicate that the initial order-frequency lift declined over the experiment period.
+
+### 7. Data Quality Summary
+
+| Data Quality Check | Result |
+|---|---:|
+| Original Orders Rows | 340,249 |
+| Test Orders Removed | 917 |
+| Exact Duplicate Rows Removed | 2,142 |
+| Cross-System Duplicate Rows Removed | 1,543 |
+| Final Clean Orders Rows | 335,647 |
+| UTC Timestamp Rows | 102,224 |
+| IST Timestamp Rows | 238,025 |
+| Refunded Orders | 10,005 |
+| Unmatched Refund Order IDs | 0 |
+| Remaining Duplicate Order IDs | 0 |
+
+The duplicate-removal counts are based on the saved cleaning-stage notebook outputs. Exact duplicate rows and cross-system duplicate order IDs were handled in separate cleaning steps.
+
+### 8. Business Recommendations
+
 1. Do not launch free delivery universally.
-2. Optimize night rider and store operating costs.
-3. Investigate high night refund rates.
-4. Prioritize Hyderabad and Gurugram.
-5. Continue targeted experiments.
+2. Optimize night rider allocation and store operating costs.
+3. Investigate the higher night refund rate.
+4. Prioritize Hyderabad and Gurugram for cost optimization.
+5. Continue targeted experiments and monitor contribution margin before scaling.
 
-### 8. Conclusion
-Day operations are profitable, while night operations
-currently generate negative contribution margin.
-Cost optimization and targeted experimentation are
-recommended before expanding night delivery.
-currently generate negative contribution margin.
-Cost optimization and targeted experimentation are
-recommended before expanding night delivery.
+### 9. Conclusion
 
+Night delivery demonstrates customer engagement potential through strong repeat behaviour and better on-time delivery. However, its current contribution margin is negative at ₹21.52 per order.
 
+Zippto should continue with a selective, profitability-focused strategy rather than expanding night operations universally.
 
+---
 
-# 9. CFO MEMO – Night Delivery Business Decision
+# 10. CFO MEMO – Night Delivery Business Decision
 
 **To:** Chief Financial Officer, Zippto  
 **Subject:** Financial Performance and Future Strategy of Night Delivery
 
 ### Executive Decision
 
-Zippto should not expand night delivery universally or introduce free delivery for all night customers at this stage. Night operations should continue selectively while the company focuses on improving unit economics, reducing operating costs and testing targeted customer incentives.
+Do not expand night delivery universally or introduce free delivery for all night customers at this stage. Continue selectively while improving unit economics and testing targeted incentives.
 
-### Key Business Evidence
+### Three Key Pieces of Evidence
 
-**1. Night Operations Are Currently Loss-Making**
+**1. Night Operations Are Loss-Making**
 
-- Day Contribution Margin per Order: ₹97.33
-- Night Contribution Margin per Order: -₹21.52
-- Night orders represent 9.26% of orders since launch.
+- Day CM per Order: ₹97.33
+- Night CM per Order: -₹21.52
+- Night Order Share: 9.26%
 
-Night orders currently reduce overall profitability despite generating additional demand.
+Night operations currently reduce profitability despite generating additional demand.
 
-**2. Night Customers Show Strong Repeat Behaviour but Higher Refunds**
+**2. Customer Engagement Is Strong, but Refunds Are Higher**
 
 - Night Repeat Customer Rate: 85.72%
 - Night Refund Rate: 8.78%
 - Day Refund Rate: 2.34%
 
-Night customers demonstrate strong repeat behaviour, but the significantly higher refund rate requires investigation.
+High repeat behaviour is encouraging, but the refund gap requires investigation.
 
-**3. Free Delivery Increases Frequency but Reduces Profitability**
+**3. Free Delivery Increases Frequency but Weakens Economics**
 
-- Night Orders per User Lift: 14.85%
-- Free Delivery Contribution Margin per Order: -₹32.91
-- Control Contribution Margin per Order: -₹8.31
-- Conversion improvement was not statistically significant.
+- Orders per Assigned User Lift: 14.85%
+- Conversion Difference: +0.35 percentage points
+- Conversion P-value: 0.3773
+- 95% CI: -0.43 to +1.14 percentage points
+- Free Delivery CM per Order: -₹32.91
+- Control CM per Order: -₹8.31
 
-Free delivery increased ordering frequency but did not demonstrate a statistically significant conversion improvement and resulted in weaker contribution margins.
+The conversion difference is not statistically significant. Higher order frequency alone does not justify the weaker contribution margin.
 
 ### Key Risks
 
-1. Continued night operations may increase financial losses if operating costs remain unchanged.
-2. Higher night refund rates may reduce net revenue and customer trust.
-3. Free delivery incentives may encourage orders without generating sufficient incremental profit.
-4. Experiment results require further validation through randomization balance checks and confidence intervals.
+1. Continued night operations may increase losses if operating costs remain high.
+2. Higher refunds may reduce net revenue and customer trust.
+3. Free delivery may generate unprofitable incremental orders.
+4. Experiment conclusions depend on valid assignment and measurement.
 
 ### Recommended Actions
 
 1. Avoid universal free delivery.
-2. Optimize rider allocation and night store operating costs.
-3. Investigate refund causes, especially during night hours.
-4. Prioritize cost optimization in Hyderabad and Gurugram.
-5. Continue targeted experiments and monitor contribution margin before scaling night operations.
+2. Optimize rider allocation and night store costs.
+3. Investigate night refund causes.
+4. Prioritize Hyderabad and Gurugram.
+5. Continue controlled, targeted experiments.
 
 ### Final Recommendation
 
-Night delivery has demonstrated customer engagement potential, but current unit economics do not support universal expansion. Zippto should adopt a selective, profitability-focused strategy and expand only when night contribution margins improve.
+Adopt a selective, profitability-focused night delivery strategy. Expand only after contribution margin improves and further experiments demonstrate sustainable business value.
 
+---
 
-
-
-# 10. AI JUDGMENT – My Analysis and Decisions
+# 11. AI JUDGMENT – My Analysis and Decisions
 
 ### 1. How I Used AI
 
-During this project, I used AI as a support tool to understand the requirements, solve coding issues, organize my analysis and improve the dashboard. It also helped me explore different ways to present the business results.
+I used AI to understand the project requirements, troubleshoot Python errors, improve analysis workflows, explore statistical methods and develop the Streamlit dashboard.
 
-### 2. What I Decided Myself
+### 2. How I Validated AI Suggestions
 
-I did not depend only on AI suggestions. I checked the data and results before making decisions.
+I checked AI-assisted calculations against the source datasets, notebook outputs, CSV exports and statistical test results.
 
-Some important decisions I made were:
+For example:
+- I checked delivered-order and contribution-margin calculations against the cleaned data.
+- I verified the free delivery conversion result using a two-proportion statistical test.
+- I used the p-value and confidence interval to avoid treating a small conversion difference as proven improvement.
+- I checked the deployed dashboard against the exported analysis outputs.
 
-- I used 00:00 to 04:00 IST as the night-time window.
-- I compared day and night performance to understand which period was more profitable.
-- I focused on contribution margin per order, not just the number of orders.
-- I compared the free delivery and control groups before deciding whether free delivery was a good idea.
-- I identified Hyderabad and Gurugram as the cities that need more attention because of their negative night margins.
+### 3. An Important Analytical Judgment
 
-### 3. What I Learned from the Results
+The initial interpretation of increased orders could have suggested that free delivery was successful. However, checking contribution margin showed that free delivery had a more negative CM per order than the control group.
 
-The analysis showed me that getting more orders does not always mean making more profit.
+This demonstrated that more orders do not necessarily mean more profit. I therefore did not recommend universal free delivery.
 
-Free delivery increased night orders per user, but the contribution margin became more negative. I also found that night customers had a higher repeat rate, but night refunds were higher than day refunds.
+### 4. Limitations and Further Checks
 
-This helped me understand why business decisions should consider both customer behaviour and profitability.
-
-### 4. What Still Needs to Be Checked
-
-There are a few areas that need further investigation:
-
-- Check whether both experiment groups were properly balanced before the experiment.
-- Study why night-time refunds are higher.
-- Understand the reasons behind losses in Hyderabad and Gurugram.
-- Monitor whether the free delivery impact continues over time.
+- Experiment baseline characteristics should be checked to assess randomization balance.
+- Night refunds need deeper investigation.
+- City-level operating costs need further review.
+- The experiment should be monitored for sustained impact over time.
 
 ### 5. My Final Decision
 
-Based on my analysis, I would not recommend free delivery for all night customers right now.
+I would not recommend free delivery for all night customers right now.
 
-I would first focus on reducing night operating costs, improving delivery and refund performance, and testing smaller targeted offers.
+I would prioritize operating-cost optimization, refund reduction and targeted experiments.
 
-My main learning from this project is that a business should focus on profitable growth, not just increasing order numbers.
+My main learning is that data-driven business decisions must consider profitability, statistical evidence and customer behaviour together.
+
