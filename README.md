@@ -1,6 +1,12 @@
 
 # Zippto Night Owl - Data Analytics Project
 
+🚀 **Live Dashboard:** [View Zippto Night Owl Analytics](https://zippto-night-owl-analytics-judrb5a8nbjjjiivalsg5m.streamlit.app/)
+
+📊 **Project Type:** End-to-End Data Analytics | Business Analysis
+
+**Objective:** Analyze late-night delivery operations (12 AM–4 AM) to understand profitability, customer behaviour, and the impact of free delivery experiments.
+
 ## Project Overview
 Analysis of Zippto's night delivery operations (00:00–04:00 IST),
 covering profitability, customer behaviour and free delivery experiments.
