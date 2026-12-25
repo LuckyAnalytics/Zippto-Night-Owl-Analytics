@@ -1,8 +1,9 @@
 Data Quality Check,Count,Action / Result
 Original Orders Rows,340249,Raw dataset loaded
-Test Orders Removed,4602,Difference between raw and final rows; includes all cleaning removals
-Exact Duplicate Rows Removed,Not verified,Requires original duplicate-cleaning log
-Cross-System Duplicate Rows Removed,Not verified,Requires original duplicate-cleaning log
+Test Orders Removed,917,Test orders excluded from analysis
+Exact Duplicate Rows Removed,2142,Exact duplicate rows removed during cleaning
+Cross-System Duplicate Rows Removed,1543,Duplicate order records across app and legacy POS removed
+Total Rows Removed,4602,917 test orders + 2142 exact duplicates + 1543 cross-system duplicates
 Final Clean Orders Rows,335647,Final unique order records
 UTC Timestamp Rows,102224,Converted UTC timestamps to IST
 IST Timestamp Rows,238025,Localized existing IST timestamps

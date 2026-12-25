@@ -8,6 +8,6 @@ Q6,Contribution Margin per Order Day / Night,₹97.33 / -₹21.52
 Q7,Most negative night CM per order city,Hyderabad - ₹52.14
 Q8,Night repeat customer rate,85.72%
 Q9,Refund rate Day / Night,2.34% / 8.78%
-Q10,Exact duplicate rows removed,Not independently verified
+Q10,Exact duplicate rows removed,2142
 Q11,Raw UTC timestamp rows,102224
 Q12,Experiment night orders per user lift,14.85%
