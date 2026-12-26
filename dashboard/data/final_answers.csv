@@ -1,0 +1,13 @@
+Question,Business Question,Answer
+Q1,Total delivered orders,316981
+Q2,Highest city net GMV,"Bengaluru - ₹32,091,202.91"
+Q3,Night order share,9.26%
+Q4,Day AOV / Night AOV,₹576.04 / ₹475.08
+Q5,On-time delivery Day / Night,66.55% / 80.31%
+Q6,Contribution Margin per Order Day / Night,₹97.33 / -₹21.52
+Q7,Most negative night CM per order city,Hyderabad - ₹52.14
+Q8,Night repeat customer rate,85.72%
+Q9,Refund rate Day / Night,2.34% / 8.78%
+Q10,Exact duplicate rows removed,2142
+Q11,Raw UTC timestamp rows,102224
+Q12,Experiment night orders per user lift,14.85%
