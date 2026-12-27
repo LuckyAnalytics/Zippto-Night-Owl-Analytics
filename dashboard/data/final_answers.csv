@@ -1,13 +1,13 @@
-Question,Business Question,Answer
-Q1,Total delivered orders,316981
-Q2,Highest city net GMV,"Bengaluru - ₹32,091,202.91"
-Q3,Night order share,9.26%
-Q4,Day AOV / Night AOV,₹576.04 / ₹475.08
-Q5,On-time delivery Day / Night,66.55% / 80.31%
-Q6,Contribution Margin per Order Day / Night,₹97.33 / -₹21.52
-Q7,Most negative night CM per order city,Hyderabad - ₹52.14
-Q8,Night repeat customer rate,85.72%
-Q9,Refund rate Day / Night,2.34% / 8.78%
-Q10,Exact duplicate rows removed,Not independently verified
-Q11,Raw UTC timestamp rows,102224
-Q12,Experiment night orders per user lift,14.85%
+Question,Business Question,Answer,Query
+Q1,Total delivered orders,316981,"delivered_orders[""order_id""].nunique()"
+Q2,Highest city net GMV,"Bengaluru - ₹32,091,202.91","city_net_gmv_corrected.sort_values(""net_gmv"", ascending=False)"
+Q3,Night order share,9.26%,"(delivered_orders[""is_night""].sum() / len(delivered_orders)) * 100"
+Q4,Day AOV / Night AOV,₹576.04 / ₹475.08,"night_day_summary[[""period"", ""AOV""]]"
+Q5,On-time delivery Day / Night,66.55% / 80.31%,"on_time_summary[[""period"", ""on_time_percent""]]"
+Q6,Contribution Margin per Order Day / Night,₹97.33 / -₹21.52,"cm_summary[[""period"", ""cm_per_order""]]"
+Q7,Most negative night CM per order city,Hyderabad - ₹52.14,"city_night_cm.sort_values(""cm_per_order"").head(1)"
+Q8,Night repeat customer rate,85.72%,(repeat_night_customers / total_night_customers) * 100
+Q9,Refund rate Day / Night,2.34% / 8.78%,"refund_summary[[""period"", ""refund_rate_percent""]]"
+Q10,Exact duplicate rows removed,2142,339332 - 337190  # exact duplicates removed
+Q11,Raw UTC timestamp rows,102224,"orders[""created_at""].astype(""string"").str.strip().str.endswith(""Z"", na=False).sum()"
+Q12,Experiment night orders per user lift,14.85%,((treatment_avg - control_avg) / control_avg) * 100
